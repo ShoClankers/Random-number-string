@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Random Number String Generator</title>
+</head>
+<body>
+    <h1>Random Number String Generator</h1>
+    <button id="generateButton">Generate Random Number String</button>
+    <p id="randomNumberString"></p>
+
+    <script>
+        document.getElementById("generateButton").addEventListener("click", function() {
+            var randomString = Math.random().toString().slice(2, 12);
+            document.getElementById("randomNumberString").innerText = randomString;
+        });
+    </script>
+</body>
+</html>
